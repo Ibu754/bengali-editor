@@ -14,6 +14,6 @@
     "vscode-ws-jsonrpc": "^3.5.0"
   },
   "devDependencies": {
-    "vite": "^7.3.0"
+    "vite": "^7.3.2"
   }
 }
